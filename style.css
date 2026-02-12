@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+body {
+    font-size: 16px;
+    font-family: "Karla", sans-serif;
+
+    background-color: #e6eff6;
+}
+
+main {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 650px;
+
+    background-color: #fff;
+    box-shadow: 0px 10px 10px 0px #ddd;
+
+    border-radius: 5px;
+}
+
+.card-header {
+    padding: 40px;
+}
+
+.card-header h1 {
+    margin-bottom: 20px;
+
+    color: hsl(179, 62%, 43%);
+}
+
+.card-header .sub-title {
+    margin-bottom: 10px;
+    
+    font-size: 18px;
+    color: hsl(71, 73%, 54%);
+} 
+
+.card-header .sub-details {
+    line-height: 1.5;
+
+    color: hsl(218, 22%, 67%);
+}
+
+.card-body {
+    display: flex;
+}
+
+.col-6 {
+    padding: 40px;
+    width: 50%;
+}
+
+.col-6 h2 {
+    font-size: 17px;
+}
+
+.subscription-box {
+    color: #fff;
+    background-color: rgb(43 179 177);
+}
+
+.subscription-box h2{
+    margin-bottom: 20px;
+}
+
+.subscription-box .price-contaier {
+    margin-bottom: 30px;
+}
+
+.subscription-box .subscription-price {
+    margin-bottom: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-weight: 200;
+}
+
+.subscription-box .price-flag {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.subscription-btn {
+    padding: 15px 20px;
+    width: 100%;
+
+    color: #fff;
+    font-weight: 600;
+    background-color: hsl(71, 73%, 54%);
+    
+    border: none;
+    border-radius: 3px;
+
+    box-shadow: 0px 5px 3px 0px rgba(0, 0, 0, 0.2);
+}
+
+.why-us-box {
+    color: #fff;
+    background-color: rgb(74 190 189);
+}
+
+.why-us-box h2 {
+    margin-bottom: 20px;
+}
+
+.why-us-box p {
+    line-height: 1.2;
+    opacity: 0.8;
+    font-weight: 200;
+}
+
+@media (max-width: 375px) {
+    main {
+        padding: 50px 0;
+    }
+
+    .card {
+        width: 340px;
+        overflow: hidden;
+    }
+
+    .card-body {
+        flex-direction: column;
+    }
+
+    .col-6 {
+        width: 100%;
+    }
+    
+}
